@@ -102,4 +102,4 @@ Anthropic (2026). Migrating our messages API to rust. [online] AnthropicAI. Avai
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](https://github.com/polarvapourer/Shadow-Match/blob/main/LICENSE).
