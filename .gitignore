@@ -1,0 +1,22 @@
+# Secrets
+.env
+# Python
+.venv/
+__pycache__/
+# Build output
+build/
+dist/
+target/
+*.spec
+*.exe
+*.jar
+dependency-reduced-pom.xml
+# IDE settings
+.idea/
+# Logs and reports
+*.log
+reports/
+# Private notes
+TUTORIAL.md
+SECURITY_AUDIT.md
+docs/ARTICLE_EXPLAINED.md
